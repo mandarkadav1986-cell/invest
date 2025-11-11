@@ -1,0 +1,5 @@
+{
+  "name": "Ophthalmology Investigation Analyser",
+  "description": "An application for ophthalmologists to upload an Optical Coherence Tomography (OCT) scan and receive a detailed, AI-powered analysis using the Gemini API.",
+  "requestFramePermissions": []
+}
